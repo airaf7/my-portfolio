@@ -1,16 +1,47 @@
-# React + Vite
+# 🌐 Mohammad Airaf — Full-Stack Web Developer
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Welcome to my personal portfolio repository! I specialize in building responsive, scalable, and real-time web applications using the MERN stack (MongoDB, Express, React, Node.js).
 
-Currently, two official plugins are available:
+**Live Portfolio Link:** [https://chipper-biscotti-ecd876.netlify.app/](https://chipper-biscotti-ecd876.netlify.app/)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## 🚀 Featured Projects
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### 1. 🃏 Uno No Mercy (Realtime Multiplayer Game)
+A casino-themed, real-time multiplayer Uno game supporting custom rules, mobile portrait/landscape responsiveness, and WebSocket turn synchronization.
+* **Tech Stack:** React, Tailwind CSS, Framer Motion, Node.js, Express, Socket.io
+* **Live Demo:** [Play Uno No Mercy](https://uno-frontend-murex.vercel.app)
+* **Repositories:** [Frontend Repo](https://github.com/airaf7/uno-frontend) | [Backend Repo](https://github.com/airaf7/uno-backend)
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### 2. 🗺️ Ag Sahara (Travel Agency & Lead Engine)
+A full-stack travel platform featuring responsive UI for browsing tour packages and automated background integration with the Telegram Bot API for instant lead notifications.
+* **Tech Stack:** React, Node.js, Express, Telegram Bot API
+* **Repositories:** [Frontend Repo](https://github.com/airaf7/agsahara-frontend) | [Backend Repo](https://github.com/airaf7/agsahara-backend)
+
+---
+
+### 3. 🚀 Code Echo (Agency & Internship Platform)
+A clean, high-conversion digital storefront for web development services and student internship certification programs.
+* **Tech Stack:** React, Tailwind CSS, Vercel
+* **Live Site:** [codeecho.in](https://codeecho.in)
+* **Repository:** [Frontend Repo](https://github.com/airaf7/CodeEcho)
+
+---
+
+## 🛠️ Technical Skills
+
+* **Frontend:** React.js, JavaScript (ES6+), Tailwind CSS, Framer Motion, HTML5/CSS3
+* **Backend:** Node.js, Express.js, WebSockets (Socket.io), REST APIs
+* **Databases:** MongoDB
+* **Deployment & Tools:** Vercel, Netlify, Render, Git & GitHub
+
+---
+
+## 📬 Connect With Me
+
+* **Email:** your.email@example.com
+* **LinkedIn:** [linkedin.com/in/yourprofile](https://www.linkedin.com/in/mohammad-airaf/)
+* **GitHub:** [github.com/yourusername](https://github.com/airaf7/)
