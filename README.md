@@ -42,6 +42,6 @@ A clean, high-conversion digital storefront for web development services and stu
 
 ## 📬 Connect With Me
 
-* **Email:** your.email@example.com
-* **LinkedIn:** [linkedin.com/in/yourprofile](https://www.linkedin.com/in/mohammad-airaf/)
-* **GitHub:** [github.com/yourusername](https://github.com/airaf7/)
+* **Email:** airaf0151@gmail.com
+* **LinkedIn:** [linkedin.com/in/mohammad-airaf](https://www.linkedin.com/in/mohammad-airaf/)
+* **GitHub:** [github.com/airaf7](https://github.com/airaf7/)
